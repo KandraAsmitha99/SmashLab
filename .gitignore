@@ -1,0 +1,43 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Machine learning models
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+
+# Generated datasets
+ml/datasets/*
+!ml/datasets/.gitkeep
+
+# Generated storage
+storage/*
+!storage/.gitkeep
+
+# Frontend
+node_modules/
+dist/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
